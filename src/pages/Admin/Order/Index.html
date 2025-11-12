@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Modal Box</title>
+</head>
+
+<body class="bg-gray-100">
+    <!-- Overlay -->
+    <div class="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center">
+        <!-- Modal Box -->
+        <div class="bg-white w-3/4 max-w-4xl rounded-xl shadow-lg p-6 relative">
+            
+            <!-- Tombol Close -->
+            <button class="absolute top-3 right-4 text-2xl font-bold text-gray-500 hover:text-black">&times;</button>
+
+            <!-- Order Info -->
+            <div class="mb-4">
+                <h2 class="text-xl font-semibold mb-2">Order Items</h2>
+            </div>
+
+            <!-- Table -->
+            <div class="overflow-x-auto">
+                <table class="w-full border-collapse">
+                    <thead>
+                        <tr class="bg-gray-100">
+                            <th class="border px-3 py-2">Id</th>
+                            <th class="border px-3 py-2">Field</th>
+                            <th class="border px-3 py-2">Day</th>
+                            <th class="border px-3 py-2">Price</th>
+                            <th class="border px-3 py-2">Schedule</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="border text-center px-3 py-2">1</td>
+                            <td class="border text-center px-3 py-2">Malcolm Lockyer</td>
+                            <td class="border text-center px-3 py-2">26-03-2025</td>
+                            <td class="border text-center px-3 py-2">25000</td>
+                            <td class="border text-center px-3 py-2">20.00 - 21.00</td>
+                        </tr>
+                        <tr>
+                            <td class="border text-center px-3 py-2">2</td>
+                            <td class="border text-center px-3 py-2">Lockyer</td>
+                            <td class="border text-center px-3 py-2">26-03-2025</td>
+                            <td class="border text-center px-3 py-2">50000</td>
+                            <td class="border text-center px-3 py-2">21.00 - 23.00</td>
+                        </tr>
+                        <tr>
+                            <td class="border text-center px-3 py-2">3</td>
+                            <td class="border text-center px-3 py-2">Lockdown</td>
+                            <td class="border text-center px-3 py-2">27-03-2025</td>
+                            <td class="border text-center px-3 py-2">25000</td>
+                            <td class="border text-center px-3 py-2">23.00 - 24.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
